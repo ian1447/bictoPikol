@@ -132,7 +132,7 @@ export default function RankingTable() {
         b.winRate - a.winRate ||
         b.avgPointDiff - a.avgPointDiff,
     )
-    .filter((p: any) => p.played >= 4)
+    // .filter((p: any) => p.played >= 4)
     .map((p: any, index: number) => ({ ...p, rank: index + 1 }));
 
   const getMedal = (rank: number) => {

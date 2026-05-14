@@ -8,60 +8,14 @@ import { Button } from "@/components/ui/button";
 
 const schedules = [
     {
-    date: "Sunday, May 17",
-    time: "8pm–11pm (3hrs)",
-    venue: "PIKOLAI - Ubujan Coastal Road, Tagbilaran City, Bohol",
-    courts: "1 & 2 (2courts)",
+    date: "Friday, May 15",
+    time: "8AM–12AM (4hrs)",
+    venue: "COURT X - Peñaflor",
+    courts: "5 & 6 (2courts)",
     rate: "₱350/hr",
-    total: "₱2,100",
+    total: "₱2,800",
     status: "Upcoming",
-  },
-    {
-    date: "Saturday, May16",
-    time: "8pm–11pm (3hrs)",
-    venue: "PICKLE LABB - Calceta Cogon, Tagbilaran City, Bohol",
-    courts: "Leux & Zuco (2courts)",
-    rate: "₱350/hr",
-    total: "₱2,100",
-    status: "Upcoming",
-  },
-  {
-    date: "Sunday, May 10",
-    time: "8:00 PM - 11:00 PM",
-    venue: "QUIRNITA PICKLEPAD - Bingag, Dauis, Bohol",
-    courts: "Court-1 & Court-2",
-    rate: "₱350/hr",
-    total: "₱2,125",
-    status: "Finished",
-  },
-  {
-    date: "Sunday, May 3",
-    time: "8:00 PM - 11:00 PM",
-    venue: "PICKLE DISTRICT - Sungculan, Dauis, Bohol",
-    courts: "Court-1 & Court-2",
-    rate: "₱350/hr",
-    total: "₱2,125",
-    status: "Finished",
-  },
-  {
-    date: "Sunday, April 26",
-    time: "8:00 PM - 11:00 PM",
-    venue:
-      "THE PICKLE PORT - JJ's Seafood Village, K of C Drive, Gallares St. Pob.2, Tagbilaran City",
-    courts: "Court-1 & Court-2",
-    rate: "₱350/hr",
-    total: "₱2,205",
-    status: "Finished",
-  },
-  {
-    date: "Saturday, April 25",
-    time: "7:00 PM - 11:00 PM (4hrs)",
-    venue: "AKW PICKLERS - Bohol Bee Farm, Dao Dauis, Bohol",
-    courts: "Court-1",
-    rate: "₱350/hr",
-    total: "₱1,415",
-    status: "Finished",
-  },
+  }
 ];
 
 export default function SchedulePage() {

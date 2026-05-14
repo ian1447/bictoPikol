@@ -61,7 +61,7 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
                 <a href="/" className="flex items-center gap-2">
                   <div className="flex aspect-square size-8 items-center justify-center rounded-lg bg-sidebar-primary text-sidebar-primary-foreground">
                     <Image
-                      src="/zlogo.jpg"
+                      src="/bicto.png"
                       alt="PickleBallZ Logo"
                       width={40}
                       height={40}
@@ -70,8 +70,8 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
                   </div>
 
                   <div className="grid text-left text-sm leading-tight">
-                    <span className="truncate font-medium">PickleBallZ</span>
-                    <span className="truncate text-xs">PickleBall</span>
+                    <span className="truncate font-medium">Bicto Pikolbol</span>
+                    <span className="truncate text-xs">Bicto Pikolbol</span>
                   </div>
                 </a>
               </SidebarMenuButton>
